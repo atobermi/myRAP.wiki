@@ -6,4 +6,13 @@
 - [ABAP REST](https://help.sap.com/docs/BTP/923180ddb98240829d935862025004d6/289477a81eec4d4e84c0302fb6835035.html) - ABAP RESTful Application Programming Model
 
 ### RAP
+- [blog links](https://blogs.sap.com/2019/10/25/getting-started-with-the-abap-restful-programming-model/) - Getting Started with the ABAP RESTful Application Programming Model (RAP)
+- [community](https://community.sap.com/topics/abap/rap) - Modern ABAP Development with the ABAP RESTful Application Programming Model (RAP)
 - [ABAP KeyWord Docu](https://help.sap.com/doc/abapdocu_cp_index_htm/CLOUD/en-US/index.htm?file=abenabap_for_rap_bos.htm) - ABAP for RAP Business Objects
+
+### CDS
+- [CDS Development User Guide](https://help.sap.com/docs/BTP/f859579898c7494dbe2449bb7f278dcc/4ed1f2e06e391014adc9fffe4e204223.html?locale=en-US)
+
+
+### examples
+- [github](https://github.com/topics/abap-environment) - abap environment in github
