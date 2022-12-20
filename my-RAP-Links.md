@@ -1,4 +1,4 @@
-Welcome to the myRAP wiki!
+
 
 ##  Links SAP Standard Documentation
 
