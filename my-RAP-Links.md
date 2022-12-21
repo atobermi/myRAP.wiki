@@ -10,6 +10,9 @@
 - [community](https://community.sap.com/topics/abap/rap) - Modern ABAP Development with the ABAP RESTful Application Programming Model (RAP)
 - [ABAP KeyWord Docu](https://help.sap.com/doc/abapdocu_cp_index_htm/CLOUD/en-US/index.htm?file=abenabap_for_rap_bos.htm) - ABAP for RAP Business Objects
 
+### RAP workshops
+- [rap100 et al](https://github.com/SAP-samples/abap-platform-rap-workshops)
+
 ### CDS
 - [CDS Development User Guide](https://help.sap.com/docs/BTP/f859579898c7494dbe2449bb7f278dcc/4ed1f2e06e391014adc9fffe4e204223.html?locale=en-US)
 
