@@ -3,7 +3,8 @@
 ##  Links SAP Standard Documentation
 
 - [ABAP BTP](https://help.sap.com/docs/BTP/65de2977205c403bbc107264b8eccf4b/6a2c1ab5a31b4ed9a2ce17a5329e1dd8.html) - SAP Business Technology Platform
-- [ABAP REST](https://help.sap.com/docs/BTP/923180ddb98240829d935862025004d6/289477a81eec4d4e84c0302fb6835035.html) - ABAP RESTful Application Programming Model
+- [ABAP REST](https://help.sap.com/docs/BTP/923180ddb98240829d935862025004d6/289477a81eec4d4e84c0302fb6835035.html) - ABAP RESTful ApplicationProgramming Model
+- [Optimistic Concurrency Control](https://help.sap.com/docs/BTP/923180ddb98240829d935862025004d6/41d72e9f31964082a7e7189f832010c3.html) - SAP Help
 
 ### RAP
 - [blog links](https://blogs.sap.com/2019/10/25/getting-started-with-the-abap-restful-programming-model/) - Getting Started with the ABAP RESTful Application Programming Model (RAP)
@@ -12,13 +13,16 @@
 
 ### RAP workshops
 - [rap100 et al](https://github.com/SAP-samples/abap-platform-rap-workshops)
+- [blog](https://developers.sap.com/tutorials/abap-environment-behavior-action.html) - Enhance Behavior With Action and Validation
+
+### Concepts
+- [Behavior](https://intelira.tech/2022/09/12/business-object-behavior-abap-restful-application-programming-model-on-premise/) Business Object Behavior @ ABAP RESTful Application Programming Model (On-Premise)
 
 ### CDS
 - [CDS Development User Guide](https://help.sap.com/docs/BTP/f859579898c7494dbe2449bb7f278dcc/4ed1f2e06e391014adc9fffe4e204223.html?locale=en-US)
 
 ### ABAP
 - [ABAP CheatSheets](https://github.com/SAP-samples/abap-cheat-sheets)
-
 
 ### examples
 - [SAP Samples](https://github.com/topics/abap-environment) - abap environment in github & sap samples ...
