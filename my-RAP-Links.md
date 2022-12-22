@@ -6,6 +6,7 @@
 - [ABAP REST](https://help.sap.com/docs/BTP/923180ddb98240829d935862025004d6/289477a81eec4d4e84c0302fb6835035.html) - ABAP RESTful ApplicationProgramming Model
 - [Optimistic Concurrency Control](https://help.sap.com/docs/BTP/923180ddb98240829d935862025004d6/41d72e9f31964082a7e7189f832010c3.html) - SAP Help
 - [Naming](https://help.sap.com/docs/ABAP_PLATFORM_NEW/fc4c71aa50014fd1b43721701471913d/8b8f9d8f3cb948b2841d6045a255e503.html) - Naming Conventions for Development Objects
+- [Text](https://help.sap.com/docs/SAP_NETWEAVER_750/cc0c305d2fab47bd808adcad3ca7ee9d/24ef468aef1e4b6ea91ece7c49f41b65.html) - Getting Text Using Foreign Key Associations
 
 ### RAP
 - [blog links](https://blogs.sap.com/2019/10/25/getting-started-with-the-abap-restful-programming-model/) - Getting Started with the ABAP RESTful Application Programming Model (RAP)
