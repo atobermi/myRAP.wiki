@@ -32,3 +32,19 @@
 
 ### learning
 - [Learn](https://help.sap.com/learning-journeys/49047e7668844d419ccee567923a475e) - SAP BTP, ABAP Environment
+- [managed bo example](https://github.com/SAP-samples/abap-platform-rap-workshops/blob/main/rap1xx/rap100/exercises/ex1/readme.md)
+
+### Naming Convention Generate 
+
+| **RAP Layer**          |  **Artefacts**           | **Artefact Names**                                       |     
+|:---------------------- |:------------------------ |:-------------------------------------------------------- |
+| **Business Object**    |                          |                                                          |                        
+|                        |  **Data Model**          |  Data Definition Name:   **`ZRAP100_R_TravelTP_###`**    |
+|                        |                          |  Alias Name:             **`Travel`**                    |   
+|                        |  **Behavior**            |  Implementation Class:   **`ZRAP100_BP_TravelTP_###`**   |
+|                        |                          |  Draft Table Name:       **`ZRAP100_DTRAV###`**          |
+| **Service Projection** (BO Projection)  |         |  Name:                   **`ZRAP100_C_TravelTP_###`**    |   
+| **Business Services**  |                          |                                                          |          
+|                        |  **Service Definition**  |  Name:         **`ZRAP100_UI_Travel_###`**               |
+|                        |  **Service Binding**     |  Name:         **`ZRAP100_UI_Travel_O4_###`**            |
+|                        |                          |  Binding Type: **`OData V4 - UI`**                       |
