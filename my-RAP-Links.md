@@ -28,3 +28,4 @@
 
 ### examples
 - [SAP Samples](https://github.com/topics/abap-environment) - abap environment in github & sap samples ...
+- [Fiori](https://github.com/SAP-samples/fiori-elements-feature-showcase/blob/main/README.md) - SAP Fiori elements for OData V4 Feature Showcase
