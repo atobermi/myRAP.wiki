@@ -33,6 +33,7 @@
 ### learning
 - [Learn](https://help.sap.com/learning-journeys/49047e7668844d419ccee567923a475e) - SAP BTP, ABAP Environment
 - [managed bo example](https://github.com/SAP-samples/abap-platform-rap-workshops/blob/main/rap1xx/rap100/exercises/ex1/readme.md)
+- [conf](https://www.clouddna.at/sapui5-fiori/sap-fiori-elements-abapconf/) - SAP Fiori Elements ABAPConf 2021 Report – CDS Tipps Tricks
 
 ### Naming Convention Generate 
 
