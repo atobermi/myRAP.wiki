@@ -41,3 +41,4 @@
 
 ### blogs
 - [sm30](https://blogs.sap.com/2021/08/23/generating-sap-fiori-table-maintenance-dialogs-using-the-rap-generator/) - Generating SAP Fiori table maintenance apps
+- [cadaxo](http://www.cadaxo.com/contentwp/wp-content/uploads/2021/07/Webinar-ABAP-RAP.pdf)
