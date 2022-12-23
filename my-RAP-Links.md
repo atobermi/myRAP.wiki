@@ -37,6 +37,7 @@
 
 ### Elements
 - [drop](https://blogs.sap.com/2018/11/16/dropdown-list-in-fiori-elements/) - Dropdown List in Fiori Elements
+- [drop](https://sapabapcentral.blogspot.com/2021/09/building-dropdown-list-using-value-help.html) - in sapabapcentral.blogspot.com
 
 ### blogs
 - [sm30](https://blogs.sap.com/2021/08/23/generating-sap-fiori-table-maintenance-dialogs-using-the-rap-generator/) - Generating SAP Fiori table maintenance apps
