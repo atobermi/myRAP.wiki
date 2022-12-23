@@ -17,6 +17,7 @@
 - [rap100 et al](https://github.com/SAP-samples/abap-platform-rap-workshops)
 - [blog](https://developers.sap.com/tutorials/abap-environment-behavior-action.html) - Enhance Behavior With Action and Validation
 
+
 ### Concepts
 - [Behavior](https://intelira.tech/2022/09/12/business-object-behavior-abap-restful-application-programming-model-on-premise/) Business Object Behavior @ ABAP RESTful Application Programming Model (On-Premise)
 
@@ -42,3 +43,4 @@
 ### blogs
 - [sm30](https://blogs.sap.com/2021/08/23/generating-sap-fiori-table-maintenance-dialogs-using-the-rap-generator/) - Generating SAP Fiori table maintenance apps
 - [cadaxo](http://www.cadaxo.com/contentwp/wp-content/uploads/2021/07/Webinar-ABAP-RAP.pdf)
+- [Andre](https://blogs.sap.com/2019/03/01/how-to-implement-a-custom-entity-in-the-abap-restful-programming-model-using-remote-function-modules/) - How to implement a custom entity in the ABAP RESTful Programming Model using remote function modules
