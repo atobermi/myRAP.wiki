@@ -17,6 +17,8 @@
 - [rap100 et al](https://github.com/SAP-samples/abap-platform-rap-workshops)
 - [blog](https://developers.sap.com/tutorials/abap-environment-behavior-action.html) - Enhance Behavior With Action and Validation
 
+### Examples et more
+- [facets](https://www.samplecodeabap.com/cds-fiori-elements-object-page-facets/) - CDS-Fiori Elements – Object Page Facets
 
 ### Concepts
 - [Behavior](https://intelira.tech/2022/09/12/business-object-behavior-abap-restful-application-programming-model-on-premise/) Business Object Behavior @ ABAP RESTful Application Programming Model (On-Premise)
