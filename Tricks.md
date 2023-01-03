@@ -16,6 +16,27 @@
 
 ZMOB_R_?_TP  alias ?
 ZMOB_BP_?_TP
+
+
+@UI.headerInfo:{ typeName: 'Material', typeNamePlural: 'Materials' }
+ 
+define view ZZIMaterial
+  as select from mara
+  association [0..*] to I_MaterialText  as _Text          
+              on $projection.Material = _Text.Material
+{
+      @Search.defaultSearchElement: true
+      @Search.fuzzinessThreshold: 0.8
+      @Search.ranking: #HIGH
+      @ObjectModel.text.association: '_Text'
+ 
+      @UI.lineItem: [{position: 10 }]
+      @UI.selectionField: [{position: 10 }]
+      @UI.textArrangement: #TEXT_SEPARATE
+  key matnr as Material,
+      _Text,
+
+
 ?_DRFT
 ZMOB_C_?_TP
 ZMOB_UI_?
