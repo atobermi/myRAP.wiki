@@ -16,7 +16,10 @@
 
 ZMOB_R_?_TP  alias ?
 ZMOB_BP_?_TP
-
+?_DRFT
+ZMOB_C_?_TP
+ZMOB_UI_?
+ZMOB_UI_?_04
 
 @UI.headerInfo:{ typeName: 'Material', typeNamePlural: 'Materials' }
  
@@ -37,9 +40,6 @@ define view ZZIMaterial
       _Text,
 
 
-?_DRFT
-ZMOB_C_?_TP
-ZMOB_UI_?
-ZMOB_UI_?_04
+
 
  
