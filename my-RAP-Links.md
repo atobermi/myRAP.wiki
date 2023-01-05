@@ -24,6 +24,7 @@
 
 ### Concepts
 - [Behavior](https://intelira.tech/2022/09/12/business-object-behavior-abap-restful-application-programming-model-on-premise/) Business Object Behavior @ ABAP RESTful Application Programming Model (On-Premise)
+- [EnhBehavior](https://developers.sap.com/tutorials/abap-environment-behavior-action.html) - Enhance Behavior With Action and Validation
 
 ### CDS
 - [CDS Development User Guide](https://help.sap.com/docs/BTP/f859579898c7494dbe2449bb7f278dcc/4ed1f2e06e391014adc9fffe4e204223.html?locale=en-US)
