@@ -44,6 +44,7 @@
 - [drop](https://sapabapcentral.blogspot.com/2021/09/building-dropdown-list-using-value-help.html) - in sapabapcentral.blogspot.com
 
 ### blogs
+- [rap-gen on prem](https://blogs.sap.com/2021/06/16/how-to-use-the-rap-generator-in-sap-s-4hana-on-premise/)
 - [sm30](https://blogs.sap.com/2021/08/23/generating-sap-fiori-table-maintenance-dialogs-using-the-rap-generator/) - Generating SAP Fiori table maintenance apps
 - [cadaxo](http://www.cadaxo.com/contentwp/wp-content/uploads/2021/07/Webinar-ABAP-RAP.pdf)
 - [Andre](https://blogs.sap.com/2019/03/01/how-to-implement-a-custom-entity-in-the-abap-restful-programming-model-using-remote-function-modules/) - How to implement a custom entity in the ABAP RESTful Programming Model using remote function modules
