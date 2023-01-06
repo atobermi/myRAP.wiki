@@ -50,3 +50,4 @@
 - [cadaxo](http://www.cadaxo.com/contentwp/wp-content/uploads/2021/07/Webinar-ABAP-RAP.pdf)
 - [Andre](https://blogs.sap.com/2019/03/01/how-to-implement-a-custom-entity-in-the-abap-restful-programming-model-using-remote-function-modules/) - How to implement a custom entity in the ABAP RESTful Programming Model using remote function modules
 - [det](https://blogs.sap.com/2021/01/05/determinations-in-abap-restful-programming-model/) - Determinations in ABAP RESTful Programming Model
+- [sw-hero](https://software-heroes.com/en/blog/abap-rap-ui-annotations) - RAP - UI Annotations
