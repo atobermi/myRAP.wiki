@@ -28,6 +28,7 @@
 
 ### CDS
 - [CDS Development User Guide](https://help.sap.com/docs/BTP/f859579898c7494dbe2449bb7f278dcc/4ed1f2e06e391014adc9fffe4e204223.html?locale=en-US)
+- [DISCOVERING ABAP](https://discoveringabap.com/2021/10/06/exploring-abap-on-hana-3-cds-view-with-parameters/) - cds-view with parameter @Environment.systemField: #SYSTEM_DATE
 
 ### ABAP
 - [ABAP CheatSheets](https://github.com/SAP-samples/abap-cheat-sheets)
@@ -43,6 +44,7 @@
 ### Elements
 - [drop](https://blogs.sap.com/2018/11/16/dropdown-list-in-fiori-elements/) - Dropdown List in Fiori Elements
 - [drop](https://sapabapcentral.blogspot.com/2021/09/building-dropdown-list-using-value-help.html) - in sapabapcentral.blogspot.com
+- [ABAP Programming Model for SAPFior](https://help.sap.com/docs/SAP_NETWEAVER_750/cc0c305d2fab47bd808adcad3ca7ee9d/1104003411cf44c79f07baf963742ede.html?version=7.5.21&locale=en-US) - field hiding
 
 ### blogs
 - [rap-gen on prem](https://blogs.sap.com/2021/06/16/how-to-use-the-rap-generator-in-sap-s-4hana-on-premise/)
