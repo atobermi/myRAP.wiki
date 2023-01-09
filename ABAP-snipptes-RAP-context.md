@@ -1,0 +1,1 @@
+cl_abap_context_info=>get_system_date( )
