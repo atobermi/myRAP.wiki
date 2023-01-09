@@ -13,6 +13,10 @@
 - [community](https://community.sap.com/topics/abap/rap) - Modern ABAP Development with the ABAP RESTful Application Programming Model (RAP)
 - [ABAP KeyWord Docu](https://help.sap.com/doc/abapdocu_cp_index_htm/CLOUD/en-US/index.htm?file=abenabap_for_rap_bos.htm) - ABAP for RAP Business Objects
 - [Optimistic](https://help.sap.com/docs/BTP/923180ddb98240829d935862025004d6/41d72e9f31964082a7e7189f832010c3.html?locale=en-US) - Optimistic Concurrency Control
+- [blog](https://blogs.sap.com/2022/09/20/how-to-add-feature-control-in-abap-restful-application-programming-model/) - How to add Feature Control in RAP
+- [blog](https://blogs.sap.com/2022/11/29/extending-rap-unmanaged-query-application-with-function-import-and-segmented-buttons-part-1/) - Extending RAP Unmanaged Query Application with function import and segmented buttons: Part 1
+- [blogs](https://blogs.sap.com/tags/7e44126e-7b27-471d-a379-df205a12b1ff/) - blogs with tag rap
+
 
 ### RAP workshops
 - [rap100 et al](https://github.com/SAP-samples/abap-platform-rap-workshops)
