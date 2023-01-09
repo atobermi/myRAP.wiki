@@ -22,6 +22,7 @@
 - [rap100 et al](https://github.com/SAP-samples/abap-platform-rap-workshops)
 - [blog](https://developers.sap.com/tutorials/abap-environment-behavior-action.html) - Enhance Behavior With Action and Validation
 - [showcase](https://blogs.sap.com/2022/12/19/the-sap-fiori-elements-feature-showcase-with-rap-and-abap-cds-annotations/) - The SAP Fiori Elements feature showcase with RAP and ABAP CDS annotations
+- [showcase](https://github.com/SAP-samples/abap-platform-fiori-feature-showcase/wiki/Feature-Showcase-App-Guide#list-report---header-area) - Feature Showcase App Guide
 
 ### Examples et more
 - [facets](https://www.samplecodeabap.com/cds-fiori-elements-object-page-facets/) - CDS-Fiori Elements – Object Page Facets
