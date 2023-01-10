@@ -16,6 +16,7 @@
 - [blog](https://blogs.sap.com/2022/09/20/how-to-add-feature-control-in-abap-restful-application-programming-model/) - How to add Feature Control in RAP
 - [blog](https://blogs.sap.com/2022/11/29/extending-rap-unmanaged-query-application-with-function-import-and-segmented-buttons-part-1/) - Extending RAP Unmanaged Query Application with function import and segmented buttons: Part 1
 - [blogs](https://blogs.sap.com/tags/7e44126e-7b27-471d-a379-df205a12b1ff/) - blogs with tag rap
+- [intelira](https://intelira.tech/2022/09/12/business-object-behavior-abap-restful-application-programming-model-on-premise/)
 
 
 ### RAP workshops
