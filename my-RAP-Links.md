@@ -64,3 +64,4 @@
 
 ### helper
 - [travel](https://raw.githubusercontent.com/saphanaacademy/ABAP/master/Travel.txt) - source of travel package
+- [sapzero2hero](https://sapzero2hero.com/2022/11/29/sap-rap-managed-scenario-simple-example/) - step by step managed scenario
