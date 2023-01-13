@@ -31,6 +31,7 @@
 - [showcase](https://github.com/SAP-samples/abap-platform-fiori-feature-showcase/wiki/Feature-Showcase-App-Guide#list-report---header-area) - Feature Showcase App Guide
 
 ### Examples et more
+- [samplecodeabap](https://www.samplecodeabap.com/cds-fiori-elements-key-value-description-sap-cds-annotations/) - CDS-Fiori Elements – Key Value and Description related Annotations
 - [facets](https://www.samplecodeabap.com/cds-fiori-elements-object-page-facets/) - CDS-Fiori Elements – Object Page Facets
 
 ### Concepts
