@@ -1,4 +1,5 @@
-
+## Info
+- [blog](https://blogs.sap.com/2021/05/26/btp-scp-cap-rap...-omg/) - BTP, SCP, CAP, RAP… OMG
 
 ##  Links SAP Standard Documentation
 
