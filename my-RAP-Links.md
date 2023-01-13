@@ -12,6 +12,7 @@
 ### RAP
 - [blog links](https://blogs.sap.com/2019/10/25/getting-started-with-the-abap-restful-programming-model/) - Getting Started with the ABAP RESTful Application Programming Model (RAP)
 - [community](https://community.sap.com/topics/abap/rap) - Modern ABAP Development with the ABAP RESTful Application Programming Model (RAP)
+- [community](https://community.sap.com/topics/btp-abap-environment/rap-opensap) - ABAP RESTful Application Programming Model (RAP) at openSAP
 - [ABAP KeyWord Docu](https://help.sap.com/doc/abapdocu_cp_index_htm/CLOUD/en-US/index.htm?file=abenabap_for_rap_bos.htm) - ABAP for RAP Business Objects
 - [Optimistic](https://help.sap.com/docs/BTP/923180ddb98240829d935862025004d6/41d72e9f31964082a7e7189f832010c3.html?locale=en-US) - Optimistic Concurrency Control
 - [blog](https://blogs.sap.com/2022/09/20/how-to-add-feature-control-in-abap-restful-application-programming-model/) - How to add Feature Control in RAP
