@@ -5,8 +5,9 @@
 - [ABAP BTP](https://help.sap.com/docs/BTP/65de2977205c403bbc107264b8eccf4b/6a2c1ab5a31b4ed9a2ce17a5329e1dd8.html) - SAP Business Technology Platform
 - [ABAP REST](https://help.sap.com/docs/BTP/923180ddb98240829d935862025004d6/289477a81eec4d4e84c0302fb6835035.html) - ABAP RESTful ApplicationProgramming Model
 - [Optimistic Concurrency Control](https://help.sap.com/docs/BTP/923180ddb98240829d935862025004d6/41d72e9f31964082a7e7189f832010c3.html) - SAP Help
-- [Naming](https://help.sap.com/docs/ABAP_PLATFORM_NEW/fc4c71aa50014fd1b43721701471913d/8b8f9d8f3cb948b2841d6045a255e503.html) - Naming Conventions for Development Objects
+- [Naming.SAPHelp](https://help.sap.com/docs/ABAP_PLATFORM_NEW/fc4c71aa50014fd1b43721701471913d/8b8f9d8f3cb948b2841d6045a255e503.html) - Naming Conventions for Development Objects
 - [Text](https://help.sap.com/docs/SAP_NETWEAVER_750/cc0c305d2fab47bd808adcad3ca7ee9d/24ef468aef1e4b6ea91ece7c49f41b65.html) - Getting Text Using Foreign Key Associations
+- [developers.sap](https://developers.sap.com/tutorials/abap-environment-transactional-enablement.html) - Add Transactional Behavior to Your Core Data Services
 
 ### RAP
 - [blog links](https://blogs.sap.com/2019/10/25/getting-started-with-the-abap-restful-programming-model/) - Getting Started with the ABAP RESTful Application Programming Model (RAP)
@@ -18,6 +19,7 @@
 - [blogs](https://blogs.sap.com/tags/7e44126e-7b27-471d-a379-df205a12b1ff/) - blogs with tag rap
 - [intelira](https://intelira.tech/2022/09/12/business-object-behavior-abap-restful-application-programming-model-on-premise/) - Business Object Behavior @ ABAP REST
 - [Error](https://answers.sap.com/questions/13638736/error-while-publishing-v4-version-service-with-rap.html) - Error While Publishing V4 version service with RAP
+- [developers.sap](https://developers.sap.com/tutorials/abap-environment-transactional-enablement.html) - Add Transactional Behavior to Your Core Data Services
 
 
 ### RAP workshops
