@@ -33,6 +33,7 @@
 ### Examples et more
 - [samplecodeabap](https://www.samplecodeabap.com/cds-fiori-elements-key-value-description-sap-cds-annotations/) - CDS-Fiori Elements – Key Value and Description related Annotations
 - [facets](https://www.samplecodeabap.com/cds-fiori-elements-object-page-facets/) - CDS-Fiori Elements – Object Page Facets
+- [text-value](http://www.hanaexam.com/2021/12/understanding-attributes-text-value.html) - Understanding Attributes ,Text, Value help in S/4 HANA ABAP CDS views
 
 ### Concepts
 - [Behavior](https://intelira.tech/2022/09/12/business-object-behavior-abap-restful-application-programming-model-on-premise/) Business Object Behavior @ ABAP RESTful Application Programming Model (On-Premise)
