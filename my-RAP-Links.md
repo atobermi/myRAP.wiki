@@ -23,6 +23,8 @@
 - [Error](https://answers.sap.com/questions/13638736/error-while-publishing-v4-version-service-with-rap.html) - Error While Publishing V4 version service with RAP
 - [developers.sap](https://developers.sap.com/tutorials/abap-environment-transactional-enablement.html) - Add Transactional Behavior to Your Core Data Services
 [blog]https://blogs.sap.com/2022/01/22/abap-rap-functions-defaulting-fields-during-new-object-creation-in-unmanaged-scenario-without-draft/) - ABAP RAP / FUNCTIONS: Defaulting fields during new object creation in “Unmanaged Scenario without Draft”
+[blog](https://blogs.sap.com/2021/02/26/sap-abap-rap-fiori-elements-to-refresh-calculated-fields-without-manual-refresh/) - SAP ABAP RAP & Fiori Elements to refresh calculated fields without manual refresh ( Part – 1 ) >> aber mit eingriff in xml-annotation !
+
 
 
 ### RAP workshops
