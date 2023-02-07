@@ -3,6 +3,7 @@
 
 ##  Links SAP Standard Documentation
 
+- [Dev APPS with Elements](https://sapui5.hana.ondemand.com/sdk/#/topic/03265b0408e2432c9571d6b3feb6b1fd)
 - [ElementsFlexProgramming](https://sapui5.hana.ondemand.com/test-resources/sap/fe/core/fpmExplorer/index.html#/customElements/customElementsOverview) - SAP Fiori Elements: Flexible Programming Model Explorer
 - [ABAP BTP](https://help.sap.com/docs/BTP/65de2977205c403bbc107264b8eccf4b/6a2c1ab5a31b4ed9a2ce17a5329e1dd8.html) - SAP Business Technology Platform
 - [ABAP REST](https://help.sap.com/docs/BTP/923180ddb98240829d935862025004d6/289477a81eec4d4e84c0302fb6835035.html) - ABAP RESTful ApplicationProgramming Model
